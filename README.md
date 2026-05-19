@@ -1,1 +1,1 @@
-# food-redistribution-platform
+# NutriShare- Food Redistribution Platform
